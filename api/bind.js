@@ -1,3 +1,7 @@
 export default function handler(req, res) {
-  res.status(200).json({"msg":"","ok":true,"status":"same"});
+  res.status(200).json({
+    msg: "",
+    ok: true,
+    status: "same"
+  });
 }
