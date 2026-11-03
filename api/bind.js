@@ -1,10 +1,5 @@
 export default function handler(req, res) {
+  res.statusCode = 200;
   res.setHeader("Content-Type", "application/json");
-  res.status(200).end(
-    JSON.stringify({
-      msg: "",
-      ok: true,
-      status: "same"
-    })
-  );
+  res.end('{"msg":"","ok":true,"status":"same"}');
 }
