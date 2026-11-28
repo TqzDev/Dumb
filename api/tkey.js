@@ -1,42 +1,9 @@
+const RESPONSE_DATA = {
+	"key": "eyJ0eXBlIjoicGVybWFuZW50IiwiaWQiOiIyZTEwOWJlZCIsIm5hbWUiOiJvcmRlcjE2NDNfMSIsInRpZXIiOiJwcm8iLCJleHAiOm51bGx9.ekp_j9diBqQvYbuPkkr8LSp0I3BLcfv5El4DSkP8qEWdUoCdmn1nivfhhDWgiTqAJlFeJgckKt3Kql4BB1m5LA",
+	"hwid": "E473-0871-B161-40BC",
+	"ver": "4.6.11"
+}
 
-export default async function handler(req, res) {
-  const target = "https://cookie.free.beeceptor.com";
-
-  try {
-    const url = new URL(req.url, target);
-    const destination = `${target}${url.pathname}${url.search}`;
-
-    const headers = { ...req.headers };
-    delete headers.host;
-    delete headers.connection;
-    delete headers["content-length"];
-
-    const response = await fetch(destination, {
-      method: req.method,
-      headers,
-      body: ["GET", "HEAD"].includes(req.method)
-        ? undefined
-        : req,
-      redirect: "manual",
-      duplex: "half"
-    });
-
-    res.status(response.status);
-
-    response.headers.forEach((value, key) => {
-      if (!["transfer-encoding", "connection"].includes(key.toLowerCase())) {
-        res.setHeader(key, value);
-      }
-    });
-
-    const data = Buffer.from(await response.arrayBuffer());
-    res.end(data);
-
-  } catch (error) {
-    res.status(502).json({
-      msg: error.message,
-      ok: false,
-      status: "error"
-    });
-  }
+export default function handler(req, res) {
+  res.status(200).json(RESPONSE_DATA);
 }
