@@ -1,6 +1,6 @@
 const RESPONSE_DATA = {
-	"k": "+cHkbz0x+ChgIHuJjVyH1rsNrw8PFsyxz3L79moapkE=.3921",
-	"ok": true
+  "k": "iTFJgxFsR+f4ilIugAXw1+camqowlfd1wobvDr8MMMc=.3921",
+  "ok": true
 };
 
 export default function handler(req, res) {
