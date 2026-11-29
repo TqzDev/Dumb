@@ -1,5 +1,5 @@
 const RESPONSE_DATA = {
-  "k": "iTFJgxFsR+f4ilIugAXw1+camqowlfd1wobvDr8MMMc=.3921",
+  "k": "+cHkbz0x+ChgIHuJjVyH1rsNrw8PFsyxz3L79moapkE=.3921",
   "ok": true
 };
 
