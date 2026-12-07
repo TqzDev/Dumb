@@ -1,56 +1,19 @@
 const FEATURES = [
   {
-    "feature_name": "speed1",
-    "offset_value": "0x1956500"
-  },
-  {
-    "feature_name": "speed2",
-    "offset_value": "0x1956500"
-  },
-  {
-    "feature_name": "speed4",
-    "offset_value": "0x1956500"
-  },
-  {
-    "feature_name": "speed6",
-    "offset_value": "0x1956500"
-  },
-  {
-    "feature_name": "autoWin",
-    "offset_value": "0x1930b30"
-  },
-  {
-    "feature_name": "autoKill",
-    "offset_value": "0xccbfac"
-  },
-  {
-    "feature_name": "antiReport",
-    "offset_value": "0x7293d5"
-  },
-  {
-    "feature_name": "highDamage",
-    "offset_value": "0xcdc484,0xcdc488,0xcdc4cc"
-  },
-  {
-    "feature_name": "noCooldown",
-    "offset_value": "0xc7a584"
-  },
-  {
-    "feature_name": "extendRange",
-    "offset_value": "0xc027ec"
-  },
-  {
-    "feature_name": "towerDamage",
-    "offset_value": "0xcdc4cc"
-  },
-  {
-    "feature_name": "noRocketDamage",
-    "offset_value": "0xc5daac"
-  },
-  {
-    "feature_name": "noMineralCooldown",
-    "offset_value": "0xb859e8"
-  }
+      "extendRange": "0xc10c38",
+      "noRocketDamage": "0xc6bf3c",
+      "speed1": "0x1983ae8",
+      "speed2": "0x1983ae8",
+      "noCooldown": "0xc8941c",
+      "speed6": "0x1983ae8",
+      "highDamage": "0xced55c,0xced560,0xced5a4",
+      "noMineralCooldown": "0xb93558",
+      "antiReport": "0x7319d0",
+      "towerDamage": "0xced5a4",
+      "speed4": "0x1983ae8",
+      "autoKill": "0xcdc3fc",
+      "autoWin": "0x195e118"
+    }
 ];
 
 export default function handler(req, res) {
